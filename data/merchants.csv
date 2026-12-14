@@ -1,0 +1,26 @@
+merchant_id,merchant_name,merchant_category,merchant_city,is_high_risk_merchant
+MER-01,Amazon Pay India,E-Commerce,Bengaluru,0
+MER-02,Flipkart Internet,E-Commerce,Bengaluru,0
+MER-03,Swiggy Food Delivery,Food & Dining,Bengaluru,0
+MER-04,Zomato Online,Food & Dining,Delhi NCR,0
+MER-05,Reliance Smart Bazaar,Retail & Grocery,Mumbai,0
+MER-06,DMart Avenue Supermarts,Retail & Grocery,Mumbai,0
+MER-07,IRCTC Rail Connect,Travel & Transit,Delhi NCR,0
+MER-08,MakeMyTrip Flights,Travel & Transit,Delhi NCR,0
+MER-09,IndianOil Fuel Station,Fuel & Utilities,Mumbai,0
+MER-10,Tata Power Electricity,Fuel & Utilities,Mumbai,0
+MER-11,Apollo Pharmacy,Healthcare,Chennai,0
+MER-12,BookMyShow Entertainment,Entertainment,Mumbai,0
+MER-13,Croma Electronics,Electronics,Mumbai,0
+MER-14,Tanishq Jewellery,Luxury & Gold,Bengaluru,1
+MER-15,Kalyan Jewellers,Luxury & Gold,Chennai,1
+MER-16,CryptoVault Exchange,High-Risk Digital,Offshore / VPN,1
+MER-17,BetKing Gaming Wallet,High-Risk Digital,Offshore / VPN,1
+MER-18,QuickCash Forex Transfer,Wire & Forex,International,1
+MER-19,Global Remit Hub,Wire & Forex,International,1
+MER-20,Uber India Rides,Travel & Transit,Hyderabad,0
+MER-21,Airtel Digital Recharge,Fuel & Utilities,Delhi NCR,0
+MER-22,Myntra Fashion,E-Commerce,Bengaluru,0
+MER-23,Decathlon Sports India,Retail & Grocery,Bengaluru,0
+MER-24,PVR INOX Cinemas,Entertainment,Pune,0
+MER-25,Unknown POS Terminal 99,Unverified POS,International,1

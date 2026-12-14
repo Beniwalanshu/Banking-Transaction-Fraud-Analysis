@@ -1,0 +1,401 @@
+customer_id,full_name,home_city,kyc_status,risk_profile
+CUST-2001,Varun Patel,Hyderabad,Verified,Medium
+CUST-2002,Swati Das,Kolkata,Verified,Low
+CUST-2003,Nandini Verma,Bengaluru,Verified,Low
+CUST-2004,Rahul Malhotra,Kolkata,Verified,Low
+CUST-2005,Vikram Verma,Jaipur,Pending Re-KYC,Low
+CUST-2006,Tarun Nair,Chennai,Verified,Low
+CUST-2007,Rahul Iyer,Bengaluru,Verified,Low
+CUST-2008,Meera Verma,Chennai,Verified,Medium
+CUST-2009,Aarav Iyer,Jaipur,Verified,Medium
+CUST-2010,Pranav Patel,Hyderabad,Verified,Low
+CUST-2011,Komal Chopra,Mumbai,Verified,Low
+CUST-2012,Ritika Mehta,Hyderabad,Verified,Low
+CUST-2013,Pranav Mehta,Bengaluru,Verified,Low
+CUST-2014,Sakshi Reddy,Chennai,Verified,Medium
+CUST-2015,Aditya Patel,Chennai,Verified,Medium
+CUST-2016,Varun Kulkarni,Bengaluru,Verified,High
+CUST-2017,Gaurav Gupta,Hyderabad,Verified,Low
+CUST-2018,Ananya Patel,Bengaluru,Verified,Low
+CUST-2019,Rohan Iyer,Bengaluru,Pending Re-KYC,Low
+CUST-2020,Ritika Singh,Ahmedabad,Verified,Low
+CUST-2021,Ritika Nair,Bengaluru,Verified,Low
+CUST-2022,Pooja Rao,Chennai,Verified,Medium
+CUST-2023,Priya Nair,Chennai,Verified,Low
+CUST-2024,Rohan Joshi,Pune,Verified,Low
+CUST-2025,Aarav Iyer,Kolkata,Verified,Low
+CUST-2026,Priya Singh,Mumbai,Verified,High
+CUST-2027,Swati Reddy,Ahmedabad,Verified,Low
+CUST-2028,Varun Bansal,Pune,Pending Re-KYC,Low
+CUST-2029,Ritika Chopra,Chennai,Verified,Medium
+CUST-2030,Gaurav Joshi,Bengaluru,Verified,Medium
+CUST-2031,Abhishek Singh,Delhi NCR,Verified,Medium
+CUST-2032,Abhishek Nair,Hyderabad,Verified,Low
+CUST-2033,Aditya Das,Delhi NCR,Verified,Low
+CUST-2034,Rohan Iyer,Chandigarh,Verified,Low
+CUST-2035,Harsh Verma,Bengaluru,Verified,Low
+CUST-2036,Karthik Malhotra,Bengaluru,Verified,Low
+CUST-2037,Divya Sharma,Delhi NCR,Verified,High
+CUST-2038,Rahul Reddy,Hyderabad,Verified,Low
+CUST-2039,Meera Sharma,Mumbai,Verified,Low
+CUST-2040,Simran Patel,Delhi NCR,Pending Re-KYC,Low
+CUST-2041,Kunal Sharma,Delhi NCR,Verified,Low
+CUST-2042,Manish Sharma,Mumbai,Pending Re-KYC,Low
+CUST-2043,Pooja Joshi,Mumbai,Verified,Low
+CUST-2044,Meera Mehta,Pune,Verified,Low
+CUST-2045,Karthik Chopra,Pune,Verified,Low
+CUST-2046,Aditya Gupta,Ahmedabad,Verified,Low
+CUST-2047,Manish Iyer,Bengaluru,Verified,Medium
+CUST-2048,Deepak Patel,Hyderabad,Verified,Low
+CUST-2049,Aditya Iyer,Mumbai,Verified,Low
+CUST-2050,Nikhil Sharma,Bengaluru,Pending Re-KYC,Low
+CUST-2051,Gaurav Iyer,Pune,Verified,Low
+CUST-2052,Rohan Sharma,Mumbai,Verified,Low
+CUST-2053,Gaurav Kulkarni,Mumbai,Verified,Medium
+CUST-2054,Karthik Malhotra,Chennai,Verified,Low
+CUST-2055,Harsh Chopra,Pune,Verified,Low
+CUST-2056,Shreya Das,Delhi NCR,Verified,Low
+CUST-2057,Varun Patel,Mumbai,Verified,Low
+CUST-2058,Sakshi Das,Mumbai,Verified,High
+CUST-2059,Kavita Iyer,Pune,Verified,Low
+CUST-2060,Divya Nair,Delhi NCR,Verified,Low
+CUST-2061,Manish Verma,Mumbai,Verified,Medium
+CUST-2062,Sneha Das,Bengaluru,Verified,Low
+CUST-2063,Pranav Kulkarni,Hyderabad,Verified,Low
+CUST-2064,Deepak Joshi,Delhi NCR,Pending Re-KYC,Low
+CUST-2065,Neha Singh,Chennai,Verified,Low
+CUST-2066,Sakshi Reddy,Mumbai,Verified,Medium
+CUST-2067,Ananya Bansal,Mumbai,Verified,Low
+CUST-2068,Meera Malhotra,Delhi NCR,Verified,Medium
+CUST-2069,Manish Gupta,Mumbai,Verified,Low
+CUST-2070,Varun Verma,Pune,Verified,Low
+CUST-2071,Swati Chopra,Hyderabad,Verified,Low
+CUST-2072,Aarav Gupta,Hyderabad,Verified,Low
+CUST-2073,Tarun Mehta,Chennai,Verified,Medium
+CUST-2074,Varun Reddy,Mumbai,Verified,Low
+CUST-2075,Karthik Gupta,Jaipur,Verified,Low
+CUST-2076,Ritika Nair,Kolkata,Verified,Low
+CUST-2077,Ritika Chopra,Mumbai,Verified,Low
+CUST-2078,Nandini Reddy,Delhi NCR,Verified,High
+CUST-2079,Karthik Singh,Chennai,Verified,High
+CUST-2080,Nikhil Kulkarni,Chennai,Pending Re-KYC,Low
+CUST-2081,Tarun Reddy,Bengaluru,Verified,High
+CUST-2082,Tarun Reddy,Pune,Verified,Low
+CUST-2083,Nandini Rao,Jaipur,Pending Re-KYC,Low
+CUST-2084,Tarun Malhotra,Pune,Verified,Low
+CUST-2085,Tarun Nair,Bengaluru,Verified,Low
+CUST-2086,Gaurav Sharma,Bengaluru,Verified,Low
+CUST-2087,Tanvi Kulkarni,Pune,Verified,Low
+CUST-2088,Shreya Mehta,Bengaluru,Verified,Low
+CUST-2089,Pooja Reddy,Delhi NCR,Verified,Low
+CUST-2090,Manish Iyer,Bengaluru,Verified,Low
+CUST-2091,Gaurav Reddy,Bengaluru,Verified,Medium
+CUST-2092,Nandini Das,Ahmedabad,Verified,Low
+CUST-2093,Priya Das,Pune,Verified,Low
+CUST-2094,Manish Kulkarni,Mumbai,Verified,Low
+CUST-2095,Simran Joshi,Chandigarh,Pending Re-KYC,Low
+CUST-2096,Sakshi Reddy,Bengaluru,Verified,Low
+CUST-2097,Priya Reddy,Delhi NCR,Verified,Medium
+CUST-2098,Komal Sharma,Jaipur,Verified,Medium
+CUST-2099,Rahul Joshi,Ahmedabad,Verified,Low
+CUST-2100,Abhishek Singh,Bengaluru,Verified,Low
+CUST-2101,Manish Rao,Hyderabad,Verified,High
+CUST-2102,Kunal Singh,Chennai,Verified,Medium
+CUST-2103,Pooja Mehta,Hyderabad,Verified,Low
+CUST-2104,Abhishek Singh,Jaipur,Verified,Low
+CUST-2105,Rohan Patel,Mumbai,Pending Re-KYC,Medium
+CUST-2106,Varun Mehta,Mumbai,Verified,Medium
+CUST-2107,Kunal Reddy,Bengaluru,Verified,Low
+CUST-2108,Sneha Chopra,Delhi NCR,Verified,Low
+CUST-2109,Tarun Malhotra,Hyderabad,Verified,Low
+CUST-2110,Kavita Iyer,Bengaluru,Verified,Low
+CUST-2111,Nikhil Mehta,Hyderabad,Verified,Low
+CUST-2112,Sakshi Das,Hyderabad,Verified,Low
+CUST-2113,Tarun Verma,Bengaluru,Verified,Low
+CUST-2114,Shreya Nair,Delhi NCR,Verified,Low
+CUST-2115,Aarav Iyer,Mumbai,Verified,Low
+CUST-2116,Shreya Mehta,Delhi NCR,Verified,Low
+CUST-2117,Manish Bansal,Chennai,Verified,Medium
+CUST-2118,Simran Das,Chennai,Verified,Low
+CUST-2119,Meera Iyer,Mumbai,Verified,Low
+CUST-2120,Nikhil Chopra,Ahmedabad,Verified,Low
+CUST-2121,Shreya Mehta,Hyderabad,Verified,Medium
+CUST-2122,Shreya Bansal,Hyderabad,Verified,Medium
+CUST-2123,Tarun Das,Kolkata,Verified,Medium
+CUST-2124,Shreya Chopra,Bengaluru,Verified,Low
+CUST-2125,Gaurav Chopra,Bengaluru,Verified,Low
+CUST-2126,Neha Rao,Pune,Verified,Medium
+CUST-2127,Pranav Reddy,Mumbai,Verified,Medium
+CUST-2128,Rohan Rao,Bengaluru,Verified,Medium
+CUST-2129,Harsh Kulkarni,Kolkata,Verified,Low
+CUST-2130,Rohan Chopra,Bengaluru,Pending Re-KYC,Low
+CUST-2131,Abhishek Reddy,Kolkata,Verified,High
+CUST-2132,Tanvi Gupta,Delhi NCR,Verified,Low
+CUST-2133,Kunal Iyer,Hyderabad,Verified,Low
+CUST-2134,Varun Mehta,Jaipur,Verified,Low
+CUST-2135,Neha Mehta,Hyderabad,Verified,High
+CUST-2136,Abhishek Chopra,Mumbai,Verified,Low
+CUST-2137,Ritika Kulkarni,Hyderabad,Verified,Low
+CUST-2138,Sneha Joshi,Delhi NCR,Verified,Low
+CUST-2139,Aditya Mehta,Delhi NCR,Pending Re-KYC,Low
+CUST-2140,Harsh Gupta,Chennai,Verified,Medium
+CUST-2141,Abhishek Rao,Mumbai,Verified,High
+CUST-2142,Nikhil Sharma,Kolkata,Verified,Medium
+CUST-2143,Rohan Nair,Bengaluru,Verified,Low
+CUST-2144,Manish Nair,Chennai,Verified,Low
+CUST-2145,Tanvi Nair,Ahmedabad,Pending Re-KYC,Low
+CUST-2146,Kunal Malhotra,Pune,Verified,Medium
+CUST-2147,Ananya Reddy,Bengaluru,Verified,Low
+CUST-2148,Pooja Mehta,Mumbai,Verified,Medium
+CUST-2149,Kunal Gupta,Delhi NCR,Verified,Low
+CUST-2150,Komal Patel,Delhi NCR,Verified,Low
+CUST-2151,Tarun Patel,Ahmedabad,Pending Re-KYC,Low
+CUST-2152,Kunal Gupta,Mumbai,Verified,Low
+CUST-2153,Shreya Kulkarni,Bengaluru,Verified,Low
+CUST-2154,Rahul Malhotra,Mumbai,Verified,Medium
+CUST-2155,Aarav Nair,Delhi NCR,Verified,Low
+CUST-2156,Rahul Chopra,Pune,Verified,Low
+CUST-2157,Nikhil Bansal,Pune,Verified,Low
+CUST-2158,Meera Mehta,Delhi NCR,Verified,Low
+CUST-2159,Varun Patel,Delhi NCR,Verified,High
+CUST-2160,Rohan Nair,Bengaluru,Verified,High
+CUST-2161,Gaurav Bansal,Delhi NCR,Verified,Medium
+CUST-2162,Shreya Reddy,Chennai,Verified,Low
+CUST-2163,Karthik Gupta,Hyderabad,Verified,Low
+CUST-2164,Rohan Nair,Delhi NCR,Verified,Low
+CUST-2165,Komal Patel,Mumbai,Verified,Medium
+CUST-2166,Kavita Chopra,Chandigarh,Verified,Low
+CUST-2167,Nandini Malhotra,Mumbai,Verified,Low
+CUST-2168,Deepak Chopra,Delhi NCR,Verified,Low
+CUST-2169,Neha Iyer,Bengaluru,Verified,Low
+CUST-2170,Rohan Iyer,Bengaluru,Verified,Low
+CUST-2171,Aditya Kulkarni,Chennai,Verified,Low
+CUST-2172,Komal Malhotra,Kolkata,Verified,Low
+CUST-2173,Tarun Malhotra,Mumbai,Verified,Low
+CUST-2174,Nikhil Das,Hyderabad,Verified,Medium
+CUST-2175,Shreya Das,Mumbai,Verified,Low
+CUST-2176,Swati Joshi,Hyderabad,Verified,Low
+CUST-2177,Divya Patel,Bengaluru,Verified,Low
+CUST-2178,Pooja Joshi,Mumbai,Verified,Low
+CUST-2179,Gaurav Bansal,Mumbai,Verified,Low
+CUST-2180,Harsh Verma,Bengaluru,Verified,Low
+CUST-2181,Rahul Gupta,Hyderabad,Verified,Low
+CUST-2182,Deepak Mehta,Mumbai,Verified,Low
+CUST-2183,Deepak Mehta,Kolkata,Verified,Medium
+CUST-2184,Aditya Kulkarni,Mumbai,Verified,Low
+CUST-2185,Komal Malhotra,Bengaluru,Verified,Low
+CUST-2186,Karthik Chopra,Chandigarh,Verified,Low
+CUST-2187,Gaurav Malhotra,Mumbai,Verified,Low
+CUST-2188,Meera Patel,Kolkata,Verified,Low
+CUST-2189,Priya Singh,Delhi NCR,Verified,Low
+CUST-2190,Nandini Singh,Mumbai,Verified,Low
+CUST-2191,Priya Sharma,Hyderabad,Verified,Low
+CUST-2192,Varun Nair,Ahmedabad,Verified,Low
+CUST-2193,Sneha Bansal,Kolkata,Pending Re-KYC,Low
+CUST-2194,Tarun Joshi,Mumbai,Verified,Low
+CUST-2195,Pranav Joshi,Kolkata,Verified,Low
+CUST-2196,Harsh Bansal,Chennai,Verified,High
+CUST-2197,Rahul Patel,Ahmedabad,Verified,Medium
+CUST-2198,Ritika Mehta,Chandigarh,Verified,Low
+CUST-2199,Tarun Patel,Delhi NCR,Pending Re-KYC,Low
+CUST-2200,Kunal Verma,Bengaluru,Pending Re-KYC,Medium
+CUST-2201,Meera Kulkarni,Chennai,Verified,Medium
+CUST-2202,Sneha Chopra,Mumbai,Verified,Low
+CUST-2203,Kunal Das,Hyderabad,Verified,Medium
+CUST-2204,Tarun Rao,Hyderabad,Verified,Low
+CUST-2205,Karthik Nair,Chandigarh,Verified,High
+CUST-2206,Kunal Patel,Mumbai,Verified,Low
+CUST-2207,Tanvi Singh,Bengaluru,Verified,Medium
+CUST-2208,Aditya Iyer,Mumbai,Verified,Low
+CUST-2209,Deepak Kulkarni,Bengaluru,Verified,High
+CUST-2210,Varun Singh,Bengaluru,Verified,Medium
+CUST-2211,Simran Reddy,Delhi NCR,Verified,Low
+CUST-2212,Deepak Kulkarni,Mumbai,Verified,Medium
+CUST-2213,Neha Patel,Mumbai,Verified,Medium
+CUST-2214,Vikram Singh,Mumbai,Verified,Medium
+CUST-2215,Aarav Das,Mumbai,Verified,Low
+CUST-2216,Kavita Bansal,Mumbai,Verified,Medium
+CUST-2217,Vikram Chopra,Delhi NCR,Verified,Low
+CUST-2218,Sneha Gupta,Delhi NCR,Verified,Low
+CUST-2219,Manish Mehta,Ahmedabad,Verified,Low
+CUST-2220,Priya Kulkarni,Delhi NCR,Verified,Low
+CUST-2221,Karthik Das,Bengaluru,Verified,Low
+CUST-2222,Harsh Verma,Mumbai,Verified,Low
+CUST-2223,Rohan Rao,Chennai,Verified,Low
+CUST-2224,Tarun Bansal,Hyderabad,Verified,Low
+CUST-2225,Manish Chopra,Mumbai,Verified,Low
+CUST-2226,Swati Mehta,Chennai,Verified,Low
+CUST-2227,Nikhil Rao,Kolkata,Verified,High
+CUST-2228,Swati Gupta,Delhi NCR,Verified,Low
+CUST-2229,Neha Verma,Chennai,Verified,Low
+CUST-2230,Sakshi Chopra,Mumbai,Verified,Low
+CUST-2231,Swati Patel,Chennai,Verified,Low
+CUST-2232,Pooja Bansal,Mumbai,Verified,Medium
+CUST-2233,Komal Bansal,Mumbai,Verified,Low
+CUST-2234,Kunal Rao,Bengaluru,Verified,Low
+CUST-2235,Ananya Nair,Mumbai,Verified,Low
+CUST-2236,Deepak Nair,Kolkata,Verified,Low
+CUST-2237,Sneha Gupta,Delhi NCR,Verified,Low
+CUST-2238,Aditya Mehta,Bengaluru,Verified,Low
+CUST-2239,Pooja Mehta,Bengaluru,Verified,Medium
+CUST-2240,Simran Joshi,Delhi NCR,Verified,Low
+CUST-2241,Tarun Das,Delhi NCR,Verified,Medium
+CUST-2242,Varun Patel,Delhi NCR,Pending Re-KYC,Low
+CUST-2243,Shreya Patel,Bengaluru,Verified,Low
+CUST-2244,Abhishek Bansal,Kolkata,Verified,High
+CUST-2245,Ritika Das,Mumbai,Pending Re-KYC,Low
+CUST-2246,Pooja Bansal,Delhi NCR,Verified,Low
+CUST-2247,Vikram Bansal,Hyderabad,Verified,Low
+CUST-2248,Vikram Verma,Bengaluru,Verified,Low
+CUST-2249,Aarav Iyer,Kolkata,Verified,Low
+CUST-2250,Ananya Kulkarni,Mumbai,Verified,Low
+CUST-2251,Shreya Patel,Pune,Verified,High
+CUST-2252,Rahul Joshi,Mumbai,Verified,Low
+CUST-2253,Sneha Kulkarni,Chennai,Pending Re-KYC,Medium
+CUST-2254,Tanvi Gupta,Chennai,Pending Re-KYC,Low
+CUST-2255,Tarun Kulkarni,Delhi NCR,Verified,Low
+CUST-2256,Sneha Das,Bengaluru,Pending Re-KYC,Low
+CUST-2257,Pooja Das,Ahmedabad,Verified,Medium
+CUST-2258,Kunal Reddy,Mumbai,Pending Re-KYC,Low
+CUST-2259,Ritika Iyer,Hyderabad,Verified,Low
+CUST-2260,Komal Iyer,Chennai,Verified,Low
+CUST-2261,Tarun Verma,Delhi NCR,Verified,Low
+CUST-2262,Sneha Singh,Ahmedabad,Verified,Medium
+CUST-2263,Shreya Das,Bengaluru,Verified,High
+CUST-2264,Aditya Verma,Hyderabad,Verified,Medium
+CUST-2265,Rohan Bansal,Mumbai,Verified,Low
+CUST-2266,Kunal Mehta,Bengaluru,Verified,Low
+CUST-2267,Tarun Singh,Mumbai,Verified,Low
+CUST-2268,Pooja Reddy,Hyderabad,Verified,High
+CUST-2269,Tanvi Iyer,Mumbai,Verified,Medium
+CUST-2270,Meera Gupta,Mumbai,Pending Re-KYC,Low
+CUST-2271,Divya Mehta,Pune,Pending Re-KYC,Low
+CUST-2272,Aditya Verma,Pune,Verified,High
+CUST-2273,Ritika Iyer,Kolkata,Verified,Low
+CUST-2274,Nandini Reddy,Pune,Verified,Low
+CUST-2275,Tarun Mehta,Delhi NCR,Verified,Low
+CUST-2276,Deepak Nair,Delhi NCR,Verified,Low
+CUST-2277,Kunal Rao,Delhi NCR,Verified,Medium
+CUST-2278,Harsh Malhotra,Chandigarh,Verified,Low
+CUST-2279,Gaurav Sharma,Chandigarh,Verified,Low
+CUST-2280,Varun Singh,Delhi NCR,Verified,Medium
+CUST-2281,Komal Malhotra,Chandigarh,Verified,Low
+CUST-2282,Abhishek Joshi,Hyderabad,Verified,Low
+CUST-2283,Ritika Kulkarni,Mumbai,Verified,Low
+CUST-2284,Abhishek Nair,Ahmedabad,Verified,Medium
+CUST-2285,Varun Sharma,Bengaluru,Verified,Low
+CUST-2286,Aarav Bansal,Hyderabad,Verified,Low
+CUST-2287,Meera Mehta,Mumbai,Verified,Low
+CUST-2288,Divya Patel,Bengaluru,Verified,High
+CUST-2289,Kunal Reddy,Hyderabad,Verified,Medium
+CUST-2290,Karthik Rao,Bengaluru,Verified,Low
+CUST-2291,Manish Rao,Delhi NCR,Pending Re-KYC,Low
+CUST-2292,Pooja Rao,Delhi NCR,Verified,Low
+CUST-2293,Aarav Nair,Mumbai,Verified,Low
+CUST-2294,Varun Bansal,Hyderabad,Verified,Low
+CUST-2295,Nandini Kulkarni,Mumbai,Verified,Low
+CUST-2296,Aarav Das,Chennai,Verified,Medium
+CUST-2297,Deepak Mehta,Jaipur,Verified,Low
+CUST-2298,Aditya Patel,Hyderabad,Verified,Low
+CUST-2299,Priya Rao,Delhi NCR,Verified,Medium
+CUST-2300,Aditya Mehta,Delhi NCR,Verified,Low
+CUST-2301,Pooja Chopra,Mumbai,Verified,Low
+CUST-2302,Ananya Kulkarni,Pune,Verified,Low
+CUST-2303,Tarun Sharma,Mumbai,Verified,Medium
+CUST-2304,Manish Kulkarni,Mumbai,Verified,High
+CUST-2305,Aditya Iyer,Pune,Verified,Low
+CUST-2306,Gaurav Patel,Chandigarh,Verified,Low
+CUST-2307,Abhishek Rao,Bengaluru,Verified,Low
+CUST-2308,Tarun Mehta,Bengaluru,Verified,Low
+CUST-2309,Rahul Chopra,Mumbai,Verified,Low
+CUST-2310,Pranav Malhotra,Mumbai,Verified,Low
+CUST-2311,Aditya Kulkarni,Hyderabad,Verified,Low
+CUST-2312,Simran Das,Bengaluru,Verified,Low
+CUST-2313,Neha Reddy,Ahmedabad,Verified,Low
+CUST-2314,Deepak Malhotra,Delhi NCR,Verified,Low
+CUST-2315,Aditya Verma,Kolkata,Verified,Low
+CUST-2316,Neha Das,Mumbai,Verified,Low
+CUST-2317,Tanvi Chopra,Chennai,Verified,Low
+CUST-2318,Kunal Das,Ahmedabad,Pending Re-KYC,Low
+CUST-2319,Tarun Mehta,Bengaluru,Verified,Low
+CUST-2320,Tanvi Nair,Chennai,Verified,Low
+CUST-2321,Rohan Chopra,Jaipur,Verified,Medium
+CUST-2322,Nandini Malhotra,Bengaluru,Verified,Low
+CUST-2323,Harsh Nair,Pune,Verified,Low
+CUST-2324,Tarun Gupta,Mumbai,Verified,Low
+CUST-2325,Rohan Gupta,Pune,Verified,Low
+CUST-2326,Rahul Sharma,Delhi NCR,Verified,Low
+CUST-2327,Harsh Verma,Bengaluru,Verified,Low
+CUST-2328,Rohan Kulkarni,Delhi NCR,Verified,Low
+CUST-2329,Swati Gupta,Pune,Verified,Low
+CUST-2330,Shreya Chopra,Bengaluru,Verified,Low
+CUST-2331,Komal Malhotra,Mumbai,Verified,Low
+CUST-2332,Neha Iyer,Mumbai,Verified,Low
+CUST-2333,Manish Kulkarni,Mumbai,Verified,Low
+CUST-2334,Vikram Kulkarni,Ahmedabad,Verified,High
+CUST-2335,Sneha Gupta,Mumbai,Verified,Medium
+CUST-2336,Kunal Bansal,Chandigarh,Pending Re-KYC,Medium
+CUST-2337,Manish Mehta,Chandigarh,Verified,Low
+CUST-2338,Aditya Joshi,Delhi NCR,Verified,Low
+CUST-2339,Varun Kulkarni,Hyderabad,Verified,Low
+CUST-2340,Tarun Joshi,Delhi NCR,Verified,Low
+CUST-2341,Deepak Patel,Delhi NCR,Verified,Low
+CUST-2342,Gaurav Chopra,Mumbai,Verified,Low
+CUST-2343,Simran Singh,Hyderabad,Verified,Low
+CUST-2344,Rohan Reddy,Bengaluru,Verified,Low
+CUST-2345,Harsh Sharma,Mumbai,Pending Re-KYC,Low
+CUST-2346,Kavita Das,Ahmedabad,Verified,Low
+CUST-2347,Rohan Rao,Kolkata,Verified,Low
+CUST-2348,Kunal Gupta,Ahmedabad,Verified,Low
+CUST-2349,Pooja Verma,Kolkata,Verified,Low
+CUST-2350,Abhishek Rao,Bengaluru,Verified,Medium
+CUST-2351,Rahul Bansal,Mumbai,Pending Re-KYC,Medium
+CUST-2352,Tarun Das,Hyderabad,Verified,Low
+CUST-2353,Swati Kulkarni,Pune,Verified,Low
+CUST-2354,Karthik Malhotra,Chandigarh,Verified,Low
+CUST-2355,Nandini Chopra,Mumbai,Verified,Medium
+CUST-2356,Rahul Rao,Bengaluru,Verified,Low
+CUST-2357,Abhishek Bansal,Chennai,Verified,Low
+CUST-2358,Ananya Kulkarni,Delhi NCR,Verified,Low
+CUST-2359,Ritika Kulkarni,Pune,Verified,Low
+CUST-2360,Priya Chopra,Jaipur,Verified,Low
+CUST-2361,Pranav Bansal,Mumbai,Verified,Low
+CUST-2362,Pooja Malhotra,Mumbai,Verified,Low
+CUST-2363,Gaurav Singh,Chennai,Verified,Low
+CUST-2364,Tarun Rao,Ahmedabad,Verified,Low
+CUST-2365,Komal Das,Hyderabad,Verified,High
+CUST-2366,Karthik Chopra,Bengaluru,Verified,Low
+CUST-2367,Gaurav Kulkarni,Kolkata,Verified,Low
+CUST-2368,Karthik Mehta,Mumbai,Verified,Low
+CUST-2369,Vikram Gupta,Mumbai,Verified,Medium
+CUST-2370,Meera Malhotra,Mumbai,Verified,Low
+CUST-2371,Meera Verma,Delhi NCR,Verified,Low
+CUST-2372,Vikram Joshi,Delhi NCR,Verified,High
+CUST-2373,Kunal Singh,Bengaluru,Verified,Low
+CUST-2374,Gaurav Sharma,Hyderabad,Verified,Medium
+CUST-2375,Priya Nair,Mumbai,Verified,Medium
+CUST-2376,Nandini Sharma,Hyderabad,Verified,Medium
+CUST-2377,Simran Kulkarni,Bengaluru,Pending Re-KYC,Medium
+CUST-2378,Komal Gupta,Delhi NCR,Verified,Low
+CUST-2379,Komal Gupta,Chennai,Verified,Low
+CUST-2380,Harsh Patel,Chennai,Verified,Low
+CUST-2381,Komal Das,Bengaluru,Verified,Low
+CUST-2382,Manish Rao,Delhi NCR,Verified,Medium
+CUST-2383,Divya Patel,Bengaluru,Verified,Medium
+CUST-2384,Harsh Singh,Mumbai,Verified,High
+CUST-2385,Harsh Patel,Mumbai,Verified,Low
+CUST-2386,Tarun Kulkarni,Hyderabad,Verified,Medium
+CUST-2387,Tarun Mehta,Ahmedabad,Verified,Low
+CUST-2388,Rohan Rao,Mumbai,Verified,Low
+CUST-2389,Swati Gupta,Chennai,Pending Re-KYC,Low
+CUST-2390,Ritika Joshi,Kolkata,Verified,Low
+CUST-2391,Harsh Joshi,Kolkata,Verified,Medium
+CUST-2392,Rohan Mehta,Bengaluru,Verified,Low
+CUST-2393,Deepak Singh,Chennai,Pending Re-KYC,Low
+CUST-2394,Pooja Gupta,Hyderabad,Verified,Low
+CUST-2395,Kavita Reddy,Bengaluru,Verified,Medium
+CUST-2396,Manish Reddy,Delhi NCR,Pending Re-KYC,Low
+CUST-2397,Pooja Rao,Chandigarh,Verified,Medium
+CUST-2398,Swati Sharma,Mumbai,Verified,Medium
+CUST-2399,Deepak Verma,Chennai,Verified,Medium
+CUST-2400,Ritika Joshi,Pune,Verified,Medium
